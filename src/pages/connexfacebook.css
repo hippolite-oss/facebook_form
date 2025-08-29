@@ -1,0 +1,209 @@
+
+
+:root {
+  --facebook-blue: #1877f2;
+  --facebook-green: #42b72a;
+  --white: #ffffff;
+  --black: #1c1e21;
+  --gray: #606770;
+  --light-gray: #dddfe2;
+  --background: #f0f2f5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: var(--background);
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 72px 0;
+  min-height: 100vh;
+  gap: 100px;
+}
+
+.left-section {
+  flex: 1;
+  padding-right: 32px;
+}
+
+.facebook-logo {
+  color: var(--facebook-blue);
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.slogan {
+  font-size: 28px;
+  font-weight: normal;
+  line-height: 1.3;
+  color: var(--black);
+}
+
+.right-section {
+  flex: 1;
+  max-width: 396px;
+}
+
+.login-form-container {
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-input {
+  padding: 14px 16px;
+  border: 1px solid var(--light-gray);
+  border-radius: 6px;
+  font-size: 17px;
+  width: 100%;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--facebook-blue);
+  box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+.login-button {
+  background-color: var(--facebook-blue);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 12px;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-button:hover {
+  background-color: #166fe5;
+}
+
+.forgot-password {
+  color: var(--facebook-blue);
+  font-size: 14px;
+  text-decoration: none;
+  margin: 8px 0;
+  display: inline-block;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+.divider {
+  border-bottom: 1px solid var(--light-gray);
+  margin: 20px 0;
+}
+
+.create-account {
+  background-color: var(--facebook-green);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 14px;
+  width: auto;
+  margin: 0 auto;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.create-account:hover {
+  background-color: #36a420;
+}
+
+.create-page {
+  margin-top: 24px;
+  font-size: 14px;
+  color: var(--black);
+}
+
+.create-page a {
+  color: var(--black);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.create-page a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .login-container {
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px 20px;
+  }
+  
+  .left-section {
+    text-align: center;
+    padding-right: 0;
+  }
+  
+  .facebook-logo {
+    font-size: 48px;
+  }
+  
+  .slogan {
+    font-size: 24px;
+  }
+  
+  .right-section {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 500px) {
+  .facebook-logo {
+    font-size: 40px;
+  }
+  
+  .slogan {
+    font-size: 20px;
+  }
+  
+  .login-form-container {
+    padding: 15px;
+  }
+  
+  .form-input {
+    padding: 12px;
+    font-size: 16px;
+  }
+  
+  .login-button {
+    font-size: 18px;
+    padding: 10px;
+  }
+  
+  .create-account {
+    font-size: 16px;
+    padding: 12px;
+  }
+}

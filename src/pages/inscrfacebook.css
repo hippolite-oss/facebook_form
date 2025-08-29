@@ -1,0 +1,189 @@
+/* inscrfacebook.css */
+
+/* Reset et variables */
+:root {
+  --primary-color: #1877f2;
+  --success-color: #42b72a;
+  --text-color: #1c1e21;
+  --secondary-text: #606770;
+  --border-color: #dddfe2;
+  --background-color: #f0f2f5;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: var(--background-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.contentf {
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 100%;
+  max-width: 470px;
+}
+
+.contentf h1 {
+  color: var(--text-color);
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.contentf h3 {
+  color: var(--secondary-text);
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.input-group input, 
+.input-group select {
+  flex: 1;
+}
+
+input, select {
+  padding: 11px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 15px;
+  color: var(--text-color);
+  background-color: var(--white);
+}
+
+input:focus, select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px #e7f3ff;
+  outline: none;
+}
+
+label {
+  color: var(--secondary-text);
+  font-size: 12px;
+  display: block;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.radio-group {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  flex: 1;
+  min-width: 100px;
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+  margin: 0;
+  width: auto;
+}
+
+p {
+  color: var(--secondary-text);
+  font-size: 11px;
+  line-height: 1.4;
+  margin: 10px 0;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  background-color: var(--success-color);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #36a420;
+}
+
+.already-account {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .contentf {
+    padding: 15px;
+  }
+  
+  .input-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .radio-group {
+    flex-direction: column;
+  }
+  
+  .radio-group label {
+    width: 100%;
+  }
+}
+
+@media (max-width: 350px) {
+  .contentf h1 {
+    font-size: 22px;
+  }
+  
+  .contentf h3 {
+    font-size: 14px;
+  }
+  
+  input, select, button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
